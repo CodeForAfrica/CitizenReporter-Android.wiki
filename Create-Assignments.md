@@ -14,3 +14,5 @@ When an assignment is created notifications are sent out. You can decide if you 
 ### 4. Bounty
 If you wish to pay for the story, this option allows you to inform users how much you are paying for it.
 
+<img align="right" src="http://citizenreporter.codeforafrica.net/resources/active_assignments.png">
+
