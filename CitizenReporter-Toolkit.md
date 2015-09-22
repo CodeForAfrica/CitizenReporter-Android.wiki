@@ -3,6 +3,7 @@ CitizenReporter is a set of tools used by newsrooms and freelance journalists to
 
 ## Overview
 CitizenReporter has two main components:
+
 1. Android Application
 This allows the users to easily capture media and use those to create assignment based stories that can be securely sent to the newsrooms. 
 
