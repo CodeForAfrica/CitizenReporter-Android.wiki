@@ -1,5 +1,3 @@
-##Create Assignments 
-
 <img align="right" src="http://citizenreporter.codeforafrica.net/resources/assignments.png">
 
 Assignments are created on the admin dashboard by users given the right permissions to do so. Here is a summary of the options:
