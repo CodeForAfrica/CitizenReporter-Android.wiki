@@ -1,0 +1,1 @@
+![](http://citizenreporter.codeforafrica.net/img/badge-android-darker.png)
