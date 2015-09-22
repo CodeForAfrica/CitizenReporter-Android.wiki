@@ -13,4 +13,4 @@ The active assignments widget allows you to track the responses to a specific as
 
 Assignments can also be edited on a familiar Wordpress WYSYG interface. You can click on one on the dashboard widgets or on the 'View assignments' screen from the main menu.
 
-<img src="http://citizenreporter.codeforafrica.net/resources/edit_assignments.png">
+<img src="http://citizenreporter.codeforafrica.net/resources/edit_assignment.png">
