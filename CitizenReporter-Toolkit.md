@@ -9,6 +9,7 @@ This allows the users to easily capture media and use those to create assignment
 
 2. Web based dashboard
 The dashboard is where the newsroom or freelance journalist can view all the submitted media, and also create assignments. The dashboard also allows the admin to among other things:
-* Use a chat widget to keep in touch with their journalists.
-* Confirm and track payments.
-* Provide feedback on submitted content
+
+    * Use a chat widget to keep in touch with their journalists.
+    * Confirm and track payments.
+    * Provide feedback on submitted content
