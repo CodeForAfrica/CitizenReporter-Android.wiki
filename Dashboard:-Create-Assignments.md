@@ -20,19 +20,3 @@ When an assignment is created notifications are sent out. You can decide if you 
 
 If you wish to pay for the story, this option allows you to inform users how much you are paying for it.
 
-
-
-
-
-##Administer Assignments 
-
-<img align="left" src="http://citizenreporter.codeforafrica.net/resources/active_assignments.png">
-
-Once assignments are created you can view their status and edit them.
-
-The active assignments widget allows you to track the responses to a specific assignents and the deadline has different color codes depending on how urgent the assignment is.
-
-* Red means the assignment is due today
-* Yellow means the assignment is due within the next seven days
-* Green if for assignments whose deadlines are more than seven days away
-* Grey is show when the deadline has expired
