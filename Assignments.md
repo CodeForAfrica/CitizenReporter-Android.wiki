@@ -26,7 +26,7 @@ If you wish to pay for the story, this option allows you to inform users how muc
 
 ##Administer Assignments 
 
-<img align="left" src="http://citizenreporter.codeforafrica.net/resources/assignments.png">
+<img align="left" src="http://citizenreporter.codeforafrica.net/resources/active_assignments.png">
 
 Once assignments are created you can view their status and edit them.
 
