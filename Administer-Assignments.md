@@ -10,6 +10,7 @@ The active assignments widget allows you to track the responses to a specific as
 * Yellow means the assignment is due within the next seven days
 * Green if for assignments whose deadlines are more than seven days away
 * Grey is show when the deadline has expired
+
 ##Edit Assignments 
 Assignments can also be edited on a familiar Wordpress WYSYG interface. You can click on one on the dashboard widgets or on the 'View assignments' screen from the main menu.
 
