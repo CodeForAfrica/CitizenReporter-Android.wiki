@@ -1,4 +1,4 @@
-##Administer Assignments 
+##Active Assignments 
 
 <img align="left" src="http://citizenreporter.codeforafrica.net/resources/active_assignments.png">
 
