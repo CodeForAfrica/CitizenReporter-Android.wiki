@@ -1,7 +1,7 @@
 [![](http://citizenreporter.codeforafrica.net/img/badge-android-darker.png)](https://play.google.com/store/apps/details?id=org.codeforafrica.citizenreporter.starreports)
 
 
-<a href="https://github.com/CodeForAfrica/CitizenReporter/issues"><img src="http://citizenreporter.codeforafrica.net/resources/issue.png" width="15px"> Report Issue</a>
+<a href="https://github.com/CodeForAfrica/CitizenReporter/issues/new"><img src="http://citizenreporter.codeforafrica.net/resources/issue.png" width="15px"> Report Issue</a>
 
 
 Need help deploying? Contact us on <a href="mailto:support@codeforafrica.org">support@codeforafrica.org</a>
