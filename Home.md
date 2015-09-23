@@ -1,13 +1,15 @@
 ![Citizen reporting](http://citizenreporter.codeforafrica.net/img/intro-bg-short.jpg)
 
-CitizenReporter is a set of tools used by newsrooms and freelance journalists to enhance their day to day by improving the story creation and publishing process.
+CitizenReporter is a set of tools for newsrooms and freelance journalists to improve the way they collect and manage breaking news from the field.
 
 ### Overview
 CitizenReporter has two main components:
 
 ## 1. Android Application
 
-This allows the users to easily capture media and use those to create assignment based stories that can be securely sent to the newsrooms. 
+This allows newsrooms to set specific news assignments for field reporters, and also allows reporters to easily capture events as photo, video, or audio reports.
+
+The app providers step-by-step guidelines for reporters, to ensure that they collect all the information that newsrooms need to verify and publish news. The app ensures content is sent securely sent to the newsroom, while protecting the metadata needed for journalistic verification.
 
 1.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Assignments" class="wiki-page-link">Assignments</a></strong>
 
@@ -20,14 +22,16 @@ This allows the users to easily capture media and use those to create assignment
 1.5 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Support-Channel" class="wiki-page-link">Support Channel</a></strong>
 
 
-## 2. Web based dashboard
+## 2. Newsroom Dashboard
 
-The dashboard is where the newsroom or freelance journalist can view all the submitted media, and also create assignments. 
+The newsrooms dashboard is a web-based management interface that editors can use to set assignments, manage reporters, and edit incoming content from the field. 
 
-The dashboard also allows the admin to among other things:
-* Use a chat widget to keep in touch with their journalists.
-* Confirm and track payments.
-* Provide feedback on submitted content
+Specific features include:
+* Reporter Profiles: create a detailed profile for all journalists on the system, including their location and expertise, to improve management of large networks of field reporters / citizen reporters.
+* Newsroom Assignments: send out general newsroom alerts asking for video / photo / audio reports about specific issues, with detailed instructions. Or, target field reporters in specific locations or with specific expertise, asking for specific types of content.
+* Live Chat: keep in touch with your reporters 'in the trenches' by using a live chat widget to instantly answer questions or to issue instructions on breaking stories.
+* Feedback Channel: give detailed feedback and advice on submitted video / photo / audio reports, to help improve the quality of reportage and to help mentor citizen reporters.
+* Payment Portal: offer cash bounties for exclusive reportage or breaking news. Or, simply track payments to reporters once their content is published.
 
 2.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Create-Assignments" class="wiki-page-link">Create Assignments</a></strong>
 
