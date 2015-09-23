@@ -28,3 +28,15 @@ The dashboard also allows the admin to among other things:
 * Use a chat widget to keep in touch with their journalists.
 * Confirm and track payments.
 * Provide feedback on submitted content
+
+2.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Administer-Assignments" class="wiki-page-link">Administer Assignments</a></strong>
+
+2.2 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Create-Assignments" class="wiki-page-link">Create Assignments</a></strong>
+
+2.3 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Feedback" class="wiki-page-link">Feedback</a></strong>
+
+2.4 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Messaging" class="wiki-page-link">Messaging</a></strong>
+
+2.5 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Payments" class="wiki-page-link">Payments</a></strong>
+
+2.6 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/User-Submissions" class="wiki-page-link">User Submissions</a></strong>
