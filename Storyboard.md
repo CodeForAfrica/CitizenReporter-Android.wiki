@@ -1,4 +1,4 @@
-<img src="http://citizenreporter.codeforafrica.net/resources/storyboard.png" align="left">
+<img src="http://citizenreporter.codeforafrica.net/resources/storyboard.png" align="right" width="300px">
 This is the core functionality of the application. Storyboard allows is where you compose your story. 
 
 ### Adding Media
@@ -21,3 +21,4 @@ The top bar has additional buttons.
     * Publish 
     When your story is ready to be submitted you can use this button to send it to the newsroom. An internet connection is required to do that. Pleas note that once a story is published you will not be able to edit it on the app.
 
+You can view a list of the stories you have created on the 'My Stories' section of the home screen.
