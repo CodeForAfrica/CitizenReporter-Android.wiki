@@ -3,7 +3,7 @@
 <td>
 Once signed in the user is presented with a list of active assignments on the home screen. Each assignment card has metadata associated with the assignment to indicate the location, the media types required and the deadline.
 </td>
-<td>
+<td width="300px">
 <img src="http://citizenreporter.codeforafrica.net/resources/app_assignments.png" width="300px">  
 </td>
 </tr>
