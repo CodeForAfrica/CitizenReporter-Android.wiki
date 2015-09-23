@@ -2,4 +2,4 @@ The chat functionality allows for real time communication between the editors an
 
 <img align="left" width="350px"  src="http://citizenreporter.codeforafrica.net/resources/messaging_dashboard.png">
 
-<img width="300px" src="http://citizenreporter.codeforafrica.net/resources/messaging_app.png">
+<img width="250px" src="http://citizenreporter.codeforafrica.net/resources/messaging_app.png">
