@@ -3,13 +3,19 @@
 CitizenReporter is a set of tools that help newsrooms and freelance journalists improve the way they collect and manage breaking news from the field.
 
 ### Overview
-CitizenReporter has two main components:
+CitizenReporter consists of two tools:
 
 ## 1. Android Application
 
-This allows newsrooms to set specific news assignments for field reporters, and also allows reporters to easily capture events as video, photo and/or audio reports.
+The public facing tool is a downloadable app for Android-based mobile phones.
 
-The app providers step-by-step guidelines for reporters, to help them compose professional news stories, while ensuring that they collect all the information that newsrooms need to verify and publish news. The app sends all content securely to the newsroom, while protecting the metadata needed for journalistic verification.
+The app is fully customizable, so that media networks or civic watchdog organisations can deploy branded versions of the app for their own networks of journalists for citizen reporters (including specialised 'frontline monitors' for elections and similar events).
+
+The app allows newsrooms or civic watchdogs to set specific news assignments for field reporters, and also allows reporters to easily capture events as video, photo and/or audio reports.
+
+The app providers step-by-step guidelines for reporters, to help them compose professional news stories, while ensuring that they collect all the information that newsrooms need to verify and publish news. The in-built guidelines include tips for composing the best possible photos for publication, as well as links to sister apps such as StoryCheck (which provides checklists for specific types of news events) and StoryLessons (which provides step-by-step lessons on basic journalism).
+
+The app sends all content securely to the newsroom, while protecting the metadata needed for journalistic verification.
 
 1.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Assignments" class="wiki-page-link">Assignments</a></strong>
 
@@ -24,7 +30,7 @@ The app providers step-by-step guidelines for reporters, to help them compose pr
 
 ## 2. Newsroom Dashboard
 
-The newsrooms dashboard is a web-based management interface that editors can use to set assignments, manage reporters, and edit incoming content from the field. 
+The newsroom dashboard is a web-based management interface that editors use to set assignments, manage reporters, edit incoming content from the field, and pay reporters for their work. 
 
 Specific features include:
 * Reporter Profiles: create a detailed profile for all journalists on the system, including their location and expertise, to improve management of large networks of field reporters / citizen reporters.
