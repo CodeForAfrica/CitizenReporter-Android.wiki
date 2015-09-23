@@ -6,7 +6,7 @@ You can add media by clicking on any of the media capture buttons at the bottom 
 
 ### Questionnare
 
-This is organised in a 5W + H format to enable the contributer easily create a more descriptive story. each question has a check mark beside it that turns green when the question is filled. 
+This is organised in a 5W + H format to enable the contributor easily create a more descriptive story. each question has a check mark beside it that turns green when the question is filled. 
 
 ### Set own price
 
@@ -19,4 +19,4 @@ The top bar has additional buttons.
     This button is for saving a draft locally that you can come back to modify later before you send it to the newsroom
     * Publish 
     When your story is ready to be submitted you can use this button to send it to the newsroom. An internet connection is required to do that. Pleas note that once a story is published you will not be able to edit it on the app.
-
+<img src="http://citizenreporter.codeforafrica.net/resources/storyboard.jpg" align="left">
