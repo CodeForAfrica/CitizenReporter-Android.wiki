@@ -29,9 +29,9 @@ The dashboard also allows the admin to among other things:
 * Confirm and track payments.
 * Provide feedback on submitted content
 
-2.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Administer-Assignments" class="wiki-page-link">Administer Assignments</a></strong>
+2.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Create-Assignments" class="wiki-page-link">Create Assignments</a></strong>
 
-2.2 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Create-Assignments" class="wiki-page-link">Create Assignments</a></strong>
+2.2 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Administer-Assignments" class="wiki-page-link">Administer Assignments</a></strong>
 
 2.3 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Feedback" class="wiki-page-link">Feedback</a></strong>
 
