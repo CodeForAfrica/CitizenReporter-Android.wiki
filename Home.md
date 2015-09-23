@@ -7,6 +7,8 @@ CitizenReporter has two main components:
 
 ## 1. Android Application
 
+<img src="http://citizenreporter.codeforafrica.net/resources/app_assignments.png" width="300px" align="right">
+
 This allows the users to easily capture media and use those to create assignment based stories that can be securely sent to the newsrooms. 
 
 1.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Assignments" class="wiki-page-link">Assignments</a></strong>
@@ -18,7 +20,7 @@ This allows the users to easily capture media and use those to create assignment
 1.4 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Payments" class="wiki-page-link">Payments</a></strong>
 
 1.5 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Support-Channel" class="wiki-page-link">Support Channel</a></strong>
-   
+
 
 ## 2. Web based dashboard
 
@@ -41,4 +43,4 @@ The dashboard also allows the admin to among other things:
 
 2.6 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/User-Submissions" class="wiki-page-link">User Submissions</a></strong>
 
-![Citizen reporting](http://citizenreporter.codeforafrica.net/resources/dashboard.png)
+![CitizenReporter Dashboard](http://citizenreporter.codeforafrica.net/resources/dashboard.png)
