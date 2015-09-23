@@ -40,3 +40,5 @@ The dashboard also allows the admin to among other things:
 2.5 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/Payments" class="wiki-page-link">Payments</a></strong>
 
 2.6 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/User-Submissions" class="wiki-page-link">User Submissions</a></strong>
+
+![Citizen reporting](http://citizenreporter.codeforafrica.net/resources/dashboard.png)
