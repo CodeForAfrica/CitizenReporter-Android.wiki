@@ -5,7 +5,7 @@ CitizenReporter is a set of tools used by newsrooms and freelance journalists to
 ### Overview
 CitizenReporter has two main components:
 
-**1. Android Application**
+## 1. Android Application
 
 This allows the users to easily capture media and use those to create assignment based stories that can be securely sent to the newsrooms. 
 
@@ -20,7 +20,7 @@ This allows the users to easily capture media and use those to create assignment
 1.5 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Support-Channel" class="wiki-page-link">Support Channel</a></strong>
    
 
-**2. Web based dashboard**
+## 2. Web based dashboard
 
 The dashboard is where the newsroom or freelance journalist can view all the submitted media, and also create assignments. 
 
