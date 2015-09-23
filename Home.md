@@ -1,15 +1,15 @@
 ![Citizen reporting](http://citizenreporter.codeforafrica.net/img/intro-bg-short.jpg)
 
-CitizenReporter is a set of tools for newsrooms and freelance journalists to improve the way they collect and manage breaking news from the field.
+CitizenReporter is a set of tools that help newsrooms and freelance journalists improve the way they collect and manage breaking news from the field.
 
 ### Overview
 CitizenReporter has two main components:
 
 ## 1. Android Application
 
-This allows newsrooms to set specific news assignments for field reporters, and also allows reporters to easily capture events as photo, video, or audio reports.
+This allows newsrooms to set specific news assignments for field reporters, and also allows reporters to easily capture events as video, photo and/or audio reports.
 
-The app providers step-by-step guidelines for reporters, to ensure that they collect all the information that newsrooms need to verify and publish news. The app ensures content is sent securely sent to the newsroom, while protecting the metadata needed for journalistic verification.
+The app providers step-by-step guidelines for reporters, to help them compose professional news stories, while ensuring that they collect all the information that newsrooms need to verify and publish news. The app sends all content securely to the newsroom, while protecting the metadata needed for journalistic verification.
 
 1.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Assignments" class="wiki-page-link">Assignments</a></strong>
 
