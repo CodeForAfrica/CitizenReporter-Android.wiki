@@ -9,7 +9,7 @@ Once signed in the user is presented with a list of active assignments on the ho
 </tr>
 <tr>
 <td>
-The user can then click on any of the assignments to get more information and use the quick buttons to start creating a media rich story.
+The user can then click on any of the assignments to get more information and use the quick buttons to start creating a media rich story using the [Storyboard](https://github.com/CodeForAfrica/CitizenReporter/wiki/App:-Assignments)
 </td>
 <td>
 <img src="http://citizenreporter.codeforafrica.net/resources/app_assignments_2a.png" align="right"width="300px">
