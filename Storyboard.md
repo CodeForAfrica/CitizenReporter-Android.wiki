@@ -1,3 +1,4 @@
+<img src="http://citizenreporter.codeforafrica.net/resources/storyboard.png" align="left">
 This is the core functionality of the application. Storyboard allows is where you compose your story. 
 
 ### Adding Media
@@ -19,4 +20,4 @@ The top bar has additional buttons.
     This button is for saving a draft locally that you can come back to modify later before you send it to the newsroom
     * Publish 
     When your story is ready to be submitted you can use this button to send it to the newsroom. An internet connection is required to do that. Pleas note that once a story is published you will not be able to edit it on the app.
-<img src="http://citizenreporter.codeforafrica.net/resources/storyboard.jpg" align="left">
+
