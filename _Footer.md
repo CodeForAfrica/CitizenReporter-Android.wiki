@@ -1,0 +1,1 @@
+<div align="center"><img src="http://www.codeforafrica.org/img/logos/c4a.png" height="100px"></div>
