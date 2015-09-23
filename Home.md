@@ -7,8 +7,6 @@ CitizenReporter has two main components:
 
 ## 1. Android Application
 
-<img src="http://citizenreporter.codeforafrica.net/resources/app_assignments.png" width="300px" align="right">
-
 This allows the users to easily capture media and use those to create assignment based stories that can be securely sent to the newsrooms. 
 
 1.1 <strong><a href="/CodeForAfrica/CitizenReporter/wiki/App:-Assignments" class="wiki-page-link">Assignments</a></strong>
