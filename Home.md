@@ -33,7 +33,7 @@ The app sends all content securely to the newsroom, while protecting the metadat
 The newsroom dashboard is a web-based management interface that editors use to set assignments, manage reporters, edit incoming content from the field, and pay reporters for their work. 
 
 Specific features include:
-* Reporter Profiles: create a detailed profile for all journalists on the system, including their location and expertise, to improve management of large networks of field reporters / citizen reporters.
+* Reporter Profiles: know who your contributors are by creating a detailed profile for each journalist on the system, including their location and expertise, to improve management of large networks of field reporters / citizen reporters.
 * Newsroom Assignments: send out general newsroom alerts asking for video / photo / audio reports about specific issues, with detailed instructions. Or, target field reporters in specific locations or with specific expertise, asking for specific types of content.
 * Live Chat: keep in touch with your reporters 'in the trenches' by using a live chat widget to instantly answer questions or to issue instructions on breaking stories.
 * Feedback Channel: give detailed feedback and advice on submitted video / photo / audio reports, to help improve the quality of reportage and to help mentor citizen reporters.
