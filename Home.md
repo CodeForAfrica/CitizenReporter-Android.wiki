@@ -6,7 +6,7 @@ CitizenReporter is a set of tools that help newsrooms and freelance journalists 
 CitizenReporter consists of two tools:
 
 ## 1. Android Application
-
+<img src="http://citizenreporter.codeforafrica.net/resources/app_assignments.png" width="300px" align="right">
 The public facing tool is a downloadable app for Android-based mobile phones.
 
 The app is fully customizable, so that media networks or civic watchdog organisations can deploy branded versions of the app for their own networks of journalists for citizen reporters (including specialised 'frontline monitors' for elections and similar events).
