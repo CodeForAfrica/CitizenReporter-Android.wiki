@@ -5,6 +5,6 @@
 
 ### <a href="https://github.com/CodeForAfrica/WPCitizenReporter#deployment"><img src="http://citizenreporter.codeforafrica.net/resources/deploy_dashboard.png" width="15px"> Deploy Dashboard</a>
 
-### <a href="https://github.com/CodeForAfrica/CitizenReporter/#build-instructions"><img src="http://citizenreporter.codeforafrica.net/resources/deploy_app.png" width="15px"> Set up mobile app</a>
+### <a href="https://github.com/CodeForAfrica/CitizenReporter/#build-instructions"><img src="http://citizenreporter.codeforafrica.net/resources/deploy_app.png" width="15px"> Set Up Mobile App</a>
 
 Need help deploying? Contact us on <a href="mailto:support@codeforafrica.org">support@codeforafrica.org</a>
