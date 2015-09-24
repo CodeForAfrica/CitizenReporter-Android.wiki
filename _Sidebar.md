@@ -7,4 +7,4 @@
 
 ### <a href="https://github.com/CodeForAfrica/CitizenReporter/#build-instructions"><img src="http://citizenreporter.codeforafrica.net/resources/deploy_app.png" width="15px"> Set up mobile app</a>
 
-### Need help deploying? Contact us on <a href="mailto:support@codeforafrica.org">support@codeforafrica.org</a>
+Need help deploying? Contact us on <a href="mailto:support@codeforafrica.org">support@codeforafrica.org</a>
