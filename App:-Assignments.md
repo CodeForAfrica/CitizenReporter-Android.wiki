@@ -9,7 +9,7 @@ Once signed in, users are presented with a customised list of active assignments
 </tr>
 <tr>
 <td>
-User can click on any of the assignments in their feed to get detailed information, to contact the commissioning editor, or to get straight to work by clicking on any of the 'quick luanch' buttons to start creating a media rich story using the <a href="https://github.com/CodeForAfrica/CitizenReporter/wiki/Storyboard">Storyboard</a>
+Users can click on any of the assignments in their feed to get detailed information, to contact the commissioning editor, or to get straight to work by clicking on any of the 'quick luanch' buttons to start creating a media rich story using the <a href="https://github.com/CodeForAfrica/CitizenReporter/wiki/Storyboard">Storyboard</a>
 </td>
 <td>
 <img src="http://citizenreporter.codeforafrica.net/resources/app_assignments_2a.png" align="right"width="350px">
