@@ -30,7 +30,7 @@ The app sends all content securely to the newsroom, while protecting the metadat
 
 ## 2. Newsroom Dashboard
 
-The newsroom dashboard is a web-based management interface that editors use to set assignments, manage reporters, edit incoming content from the field, and pay reporters for their work. 
+The newsroom dashboard is a wordpress web-based management interface that editors use to set assignments, manage reporters, edit incoming content from the field, and pay reporters for their work. 
 
 Specific features include:
 * Reporter Profiles: know who your contributors are by creating a detailed profile for each journalist on the system, including their location and expertise, to improve management of large networks of field reporters / citizen reporters.
