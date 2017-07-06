@@ -1,4 +1,4 @@
-##Active Assignments 
+## Active Assignments 
 
 <img align="left" src="http://citizenreporter.codeforafrica.net/resources/active_assignments.png">
 
@@ -11,7 +11,7 @@ The active assignments widget allows you to track the responses to a specific as
 * Green is for assignments whose deadlines are more than seven days away
 * Grey is shown when the submission window has expired
 
-##Edit Assignments 
+## Edit Assignments 
 Assignments can also be edited on a familiar Wordpress WYSYG interface. You can click on one on the dashboard widgets or on the 'View assignments' screen from the main menu.
 
 <img src="http://citizenreporter.codeforafrica.net/resources/edit_assignment.png">
